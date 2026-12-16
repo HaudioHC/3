@@ -17,7 +17,7 @@
             "laughCount": 0,
             "likeCount": 0,
             "dislikeCount": 0,
-            "heartCount": 0,
+            "heartCount": 1,
             "commentCount": 0
         },
         "meta": null,
@@ -48,7 +48,7 @@
             "laughCount": 0,
             "likeCount": 1,
             "dislikeCount": 0,
-            "heartCount": 0,
+            "heartCount": 1,
             "commentCount": 0
         },
         "meta": null,
