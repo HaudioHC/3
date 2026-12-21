@@ -1,11 +1,11 @@
-# Civitai 同步报告 - 2026-12-20 03:42:12 UTC
+# Civitai 同步报告 - 2026-12-21 03:59:25 UTC
 
 - **新增图片**: 2 张
 - **删除图片**: 0 张
 
 ## 新增图片详情
-- ID: 152704404, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/205f69dd-95e9-46fa-8d03-03f3c927c729/original=true/205f69dd-95e9-46fa-8d03-03f3c927c729.jpeg
-- ID: 152704412, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/aceb7923-ca8b-444d-ba56-7dabff33836f/original=true/aceb7923-ca8b-444d-ba56-7dabff33836f.jpeg
+- ID: 152812479, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/69ef4a69-4e3f-4abd-9045-b73631ebf4a4/original=true/69ef4a69-4e3f-4abd-9045-b73631ebf4a4.jpeg
+- ID: 152812478, URL: https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ebfc779f-e928-4e09-8040-80bbe0f7aa06/original=true/ebfc779f-e928-4e09-8040-80bbe0f7aa06.jpeg
 
 ## 删除图片详情
 无
